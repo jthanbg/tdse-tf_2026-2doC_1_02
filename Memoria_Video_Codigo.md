@@ -190,17 +190,17 @@ A continuación se describen los principales componentes de hardware, módulos p
 La placa de desarrollo NUCLEO-F103RB, ilustrada en la Figura 2.1, es la unidad de procesamiento central del sistema.
 
 <div align="center">
-<p><em><img width="596" height="335" alt="STM32" src="https://github.com/user-attachments/assets/2fe6122d-9474-4260-bb42-d9273f665efd" />
+<p><em><img width="40%" alt="STM32" src="https://github.com/user-attachments/assets/2fe6122d-9474-4260-bb42-d9273f665efd" />
 </em></p>
 <p><em>Figura 2.1: Placa de desarrollo STM32 NUCLEO-F103RB.</em></p>
 </div>
 
 #### 2.3.2 Módulo Bluetooth HM-10
 
-El módulo HM-10, mostrado en la Figura 2.4, proporciona conectividad inalámbrica BLE (*Bluetooth Low Energy*) entre el prototipo y la aplicación web de monitoreo. La comunicación con el microcontrolador se realiza mediante el periférico UART, utilizando un protocolo de comandos ASCII simple. A través de este módulo, la aplicación puede recibir el estado del sistema en tiempo real y enviar nuevos parámetros de configuración.
+El módulo HM-10, mostrado en la Figura 2.2, proporciona conectividad inalámbrica BLE (*Bluetooth Low Energy*) entre el prototipo y la aplicación web de monitoreo. La comunicación con el microcontrolador se realiza mediante el periférico UART, utilizando un protocolo de comandos ASCII simple. A través de este módulo, la aplicación puede recibir el estado del sistema en tiempo real y enviar nuevos parámetros de configuración.
 
 <div align="center">
-<p><em><img width="554" height="554" alt="modulo_bluetooth" src="https://github.com/user-attachments/assets/f42934c5-417d-4320-9ae3-df4ee477a9fc" />
+<p><em><img width="30%" alt="modulo_bluetooth" src="https://github.com/user-attachments/assets/f42934c5-417d-4320-9ae3-df4ee477a9fc" />
 </em></p>
 <p><em>Figura 2.2: Módulo Bluetooth HM-10.</em></p>
 </div>
@@ -210,7 +210,7 @@ El módulo HM-10, mostrado en la Figura 2.4, proporciona conectividad inalámbri
   El módulo MQ-4, mostrada en la Figura 2.3. Se utiliza para la medición de gas metano. Toma mediciones y trasmite los datos de forma analógica.
 
 <div align="center">
-<p><em><img width="392" height="510" alt="LDR" src="https://http2.mlstatic.com/D_NQ_NP_2X_985763-CBT119412482283_102026-F.webp" />
+<p><em><img width="30%" alt="LDR" src="https://http2.mlstatic.com/D_NQ_NP_2X_985763-CBT119412482283_102026-F.webp" />
 </em></p>
 <p><em>Figura 2.3: Módulo MQ-4 para la medición de gas metano.</em></p>
 </div>
@@ -220,7 +220,7 @@ El módulo HM-10, mostrado en la Figura 2.4, proporciona conectividad inalámbri
   El módulo MQ-135, mostrada en la Figura 2.4. Se utiliza para la medición de dióxido de carbono. Toma mediciones y trasmite los datos de forma analógica.
 
 <div align="center">
-<p><em><img width="392" height="510" alt="LDR" src="https://http2.mlstatic.com/D_NQ_NP_2X_840048-MLA40298578898_012020-F.webp" />
+<p><em><img width="30%" alt="LDR" src="https://http2.mlstatic.com/D_NQ_NP_2X_840048-MLA40298578898_012020-F.webp" />
 </em></p>
 <p><em>Figura 2.4: Módulo MQ-135 para la medición de CO2.</em></p>
 </div>
@@ -230,7 +230,7 @@ El módulo HM-10, mostrado en la Figura 2.4, proporciona conectividad inalámbri
   El módulo SHT-30, mostrada en la Figura 2.5. Se utiliza para la medición de temperatura y humedad en el ambiente. A diferencia de los sensores de gas y CO2, este sensor trabaja con I2C, es decir, es digital. 
 
 <div align="center">
-<p><em><img width="392" height="510" alt="LDR" src="https://http2.mlstatic.com/D_NQ_NP_2X_749809-MLA96415163347_102025-F.webp" />
+<p><em><img width="30%" alt="LDR" src="https://http2.mlstatic.com/D_NQ_NP_2X_749809-MLA96415163347_102025-F.webp" />
 </em></p>
 <p><em>Figura 2.5: Módulo SHT-30 para la medición de temperatura y humedad.</em></p>
 </div>
@@ -240,7 +240,7 @@ El módulo HM-10, mostrado en la Figura 2.4, proporciona conectividad inalámbri
 El sistema cuenta con tres LEDs de estado, mostrados en la Figura 2.6: el LED NORMAL (verde), que indica que el sistema está activo y operando con normalidad, el LED ALERTA (rojo), que se activa y parpadea con PWM durante el Modo FALLA, y el LED SET_UP (amarillo) que indica al usuario que está configurando el sistema.
 
 <div align="center">
-<p><em><img width="240" height="210" alt="led_Estado" src="https://m.media-amazon.com/images/I/51K81os0GlL.jpg" />
+<p><em><img width="30%" alt="led_Estado" src="https://m.media-amazon.com/images/I/51K81os0GlL.jpg" />
 </em></p>
 <p><em>Figura 2.6: LEDs de estado NORMAL, SET_UP y FALLA.</em></p>
 </div>
@@ -249,7 +249,7 @@ El sistema cuenta con tres LEDs de estado, mostrados en la Figura 2.6: el LED NO
 
 El buzzer, ilustrado en la Figura 2.7, proporciona retroalimentación sonora al usuario cuando el sistema llega a un valor umbral.
 <div align="center">
-<p><em><img width="225" height="225" alt="buzzer" src="https://github.com/user-attachments/assets/0105794c-981d-4769-babe-3baea2fc975e" />
+<p><em><img width="30%" alt="buzzer" src="https://github.com/user-attachments/assets/0105794c-981d-4769-babe-3baea2fc975e" />
 </em></p>
 <p><em>Figura 2.7: Buzzer para señales sonoras de alerta.</em></p>
 </div>
@@ -263,7 +263,7 @@ El buzzer, ilustrado en la Figura 2.7, proporciona retroalimentación sonora al 
 El sistema fue implementado sobre una placa *STM32 Nucleo-F103RB*. En la Figura 3.1 se muestra el prototipo en su etapa inicial de interconexión sobre protoboard, utilizada durante las pruebas de integración de los módulos. Las Figuras **A implementar** muestran el ensamble final del circuito soldado en placa perforada, que constituye la entrega definitiva del hardware.
 
 <div align="center">
-<p><em><img width="225" height="225" alt="buzzer" src="https://i.ibb.co/zTvW2db3/Whats-App-Image-2026-12-11-at-16-06-17.jpg" />
+<p><em><img width="70%" alt="WhatsApp Image 2026-12-11 at 16 06 17" src="https://github.com/user-attachments/assets/0a3f3841-6338-4457-b6aa-d968b07b1d17" />
 </em></p>
 <p><em>Cables y conexiones en protoboard. </em></p>
 </div>
