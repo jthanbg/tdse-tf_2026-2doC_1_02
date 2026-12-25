@@ -469,7 +469,8 @@ Desarrollo de la aplicación web: la *web app* de monitoreo remoto fue desarroll
 
 ## Capítulo 7: Bibliografía y referencias
 
-[1] MercadoLibre. *Alarma Detector 5 En 1 Gas Monoxido Humo Temp Humedad 220v*. Disponible en: 
+[1] MercadoLibre. *Alarma Detector 5 En 1 Gas Monoxido Humo Temp Humedad 220v*. 
+Disponible en: 
 https://www.mercadolibre.com.ar/alarma-detector-5-en-1-gas-monoxido-humo-temp-humedad-220v/up/MLAU5478794301?pdp_filters=item_id:MLA4071061176#is_advertising=true&searchVariation=MLAU5478794301&backend_model=search-backend&be_origin=backend&position=4&search_layout=grid&type=pad&tracking_id=ff2da233-e6ae-4e55-9497-e3e930d4c748&ad_domain=VQCATCORE_LST&ad_position=4&ad_click_id=MTk4MzMxNjUtNTg2OC00Y2JlLTg4YzUtYmI4N2E0Y2I4NjRk
 
 [2] STMicroelectronics. *Reference Manual STM32F103xB*. [En línea]. Disponible en: https://www.st.com/resource/en/reference_manual/cd00171190.pdf
