@@ -237,12 +237,12 @@ El módulo HM-10, mostrado en la Figura 2.3.2, proporciona conectividad inalámb
 
 #### 2.3.6 LEDs de estado
 
-El sistema cuenta con tres LEDs de estado, mostrados en la Figura 2.3.6: el LED NORMAL (verde), que indica que el sistema está activo y operando con normalidad, el LED ALERTA (rojo), que se activa y parpadea con PWM durante el Modo FALLA, y el LED SET_UP (amarillo) que indica al usuario que está configurando el sistema.
+El sistema cuenta con tres LEDs de estado, mostrados en la Figura 2.3.6: el LED NORMAL (verde), que indica que el sistema está activo y operando con normalidad, el LED ALERTA (rojo), que se activa en conjunto con el buzzer y parpadea con PWM al llegar a un valor umbral definido por el usuario, y el LED FALLA (amarillo) que indica al usuario que hubo una falla.
 
 <div align="center">
 <p><em><img width="30%" alt="led_Estado" src="https://m.media-amazon.com/images/I/51K81os0GlL.jpg" />
 </em></p>
-<p><em>Figura 2.3.6: LEDs de estado NORMAL, SET_UP y FALLA.</em></p>
+<p><em>Figura 2.3.6: LEDs indicadores de alerta, NORMAL y FALLA.</em></p>
 </div>
 
 #### 2.3.7 Buzzer
